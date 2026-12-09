@@ -1,5 +1,5 @@
 tell application "Things3"
-	set todayTodos to to dos of list "Today"
+	set todayTodos to to dos of list "Today" whose status is open
 	set outputLines to {}
 	repeat with t in todayTodos
 		set todoName to name of t
